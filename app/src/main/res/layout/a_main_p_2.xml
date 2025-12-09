@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page_2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:gravity="center|top"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/usr_to_login"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_100"
+        android:background="@color/white">
+
+        <View
+            android:id="@+id/user_avt"
+            android:layout_width="@dimen/dp_67"
+            android:layout_height="@dimen/dp_67"
+            android:layout_margin="@dimen/dp_14"
+            android:background="@mipmap/avt_1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_14"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/user_avt"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/user_info_t_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="点击登录"
+
+                android:textColor="#ff000000"
+                android:textSize="@dimen/sp_19"
+                app:layout_constraintBottom_toTopOf="@id/user_info_t_2"
+                app:layout_constraintStart_toStartOf="parent"
+
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/user_info_t_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_2"
+                android:text="点击登录"
+                android:textColor="#ff000000"
+                android:textSize="@dimen/sp_16"
+                android:layout_marginStart="@dimen/dp_2"
+
+
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/user_info_t_1" />
+
+            <View
+                android:id="@+id/user_info_t_3"
+                android:layout_width="@dimen/dp_10"
+                android:layout_height="@dimen/dp_11"
+                android:layout_marginTop="@dimen/dp_1"
+                android:layout_marginStart="@dimen/dp_4"
+                android:background="@mipmap/ic_copy"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/user_info_t_2"
+                app:layout_constraintStart_toEndOf="@id/user_info_t_2"
+                app:layout_constraintTop_toTopOf="@id/user_info_t_2" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <View
+            android:layout_width="@dimen/dp_8"
+            android:layout_height="@dimen/dp_12"
+            android:layout_marginEnd="@dimen/dp_29"
+            android:background="@mipmap/ic_right_arr"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@+id/user_banner"
+        android:layout_width="@dimen/dp_331"
+        android:layout_height="@dimen/dp_72"
+        android:layout_marginTop="@dimen/dp_14"
+        android:background="@mipmap/ic_q_header" />
+
+    <androidx.cardview.widget.CardView
+        style="@style/card_style"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_1"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_1" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="会员中心" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <View style="@style/right_arr_img" />
+            </LinearLayout>
+
+            <View
+                style="@style/line_70"
+                android:layout_marginStart="@dimen/dp_14"
+                android:alpha="0.2" />
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_2"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_2" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="浮窗位置" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <View style="@style/right_arr_img" />
+
+            </LinearLayout>
+
+
+            <View
+                style="@style/line_70"
+                android:layout_marginStart="@dimen/dp_14"
+                android:alpha="0.2" />
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_3"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_3" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="剩余牌数" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <CheckBox
+                    android:id="@+id/activity_mine_setting_lay_3_c"
+                    style="@style/switch_btn"
+                    android:layout_marginEnd="@dimen/dp_14" />
+
+            </LinearLayout>
+
+
+            <View
+                style="@style/line_70"
+                android:layout_marginStart="@dimen/dp_14"
+                android:alpha="0.2" />
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_4"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_4" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="自动重置" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <CheckBox
+                    android:id="@+id/activity_mine_setting_lay_4_c"
+                    style="@style/switch_btn"
+                    android:layout_marginEnd="@dimen/dp_14" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+
+    <androidx.cardview.widget.CardView
+        style="@style/card_style"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_5"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_5" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="分享APP" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <View style="@style/right_arr_img" />
+            </LinearLayout>
+
+            <View
+                style="@style/line_70"
+                android:layout_marginStart="@dimen/dp_14"
+                android:alpha="0.2" />
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_6"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_6" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="关于我们" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <View style="@style/right_arr_img" />
+
+            </LinearLayout>
+
+
+            <View
+                style="@style/line_70"
+                android:layout_marginStart="@dimen/dp_14"
+                android:alpha="0.2" />
+
+            <LinearLayout
+                android:id="@+id/activity_mine_setting_lay_7"
+                style="@style/liner_item_49">
+
+                <ImageView
+                    style="@style/liner_item_img"
+                    android:src="@mipmap/ic_user_i_7" />
+
+                <TextView
+                    style="@style/text_s14_gray_main_292C33"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/dp_10"
+                    android:text="意见反馈" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <View style="@style/right_arr_img" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

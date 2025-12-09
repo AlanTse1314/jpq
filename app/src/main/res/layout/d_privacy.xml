@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_p_d"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/trans"
+    android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="@dimen/dp_331"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="@dimen/dp_14"
+        android:background="@color/white"
+        app:cardCornerRadius="@dimen/dp_5">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/dialog_submit_t_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/dp_14"
+                android:text="郑重声明"
+                android:textColor="#333333"
+                android:textSize="@dimen/sp_17" />
+
+
+            <TextView
+                android:id="@+id/dialog_submit_t_2"
+                android:layout_width="@dimen/dp_300"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/dp_10"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:text="本应用不是外挂软件，仅通过视觉识别手机屏幕上的文字进行统计，是一款通用扑克文字视觉识别软件，在任何的形式和程度上，没有涉及破译或修改游戏源代码，没有涉及破译或修改游戏客户端，没有涉及破译或修改游戏数据封包，没有涉及破译或修改游戏内存，和外挂软件在技术原理上有着本质区别，不会在游戏内自动点击操作游戏，不会干扰游戏客户端和游戏服务器的正常运行。另，由于参考统计结果或违反游戏协议与相关规定对您造成的一切损失本应用概不负责。"
+                android:textColor="#222222"
+                android:textSize="@dimen/sp_14" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_40" />
+
+            <TextView
+                android:id="@+id/dialog_month_submit"
+                android:layout_width="@dimen/dp_270"
+                android:layout_height="@dimen/dp_43"
+
+                android:layout_gravity="center"
+                android:layout_marginBottom="@dimen/dp_28"
+                android:layout_weight="1"
+                android:background="@drawable/main_btn_bg"
+                android:gravity="center"
+                android:paddingLeft="@dimen/dp_30"
+                android:paddingRight="@dimen/dp_30"
+                android:text="我已知晓"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_15" />
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="@dimen/dp_30"
+                android:paddingRight="@dimen/dp_30">
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</FrameLayout>

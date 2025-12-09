@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/trans_80"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/dp_20">
+
+
+    <View
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="@dimen/dp_245"
+        android:layout_height="wrap_content"
+
+
+        android:layout_gravity="center"
+        app:cardCornerRadius="@dimen/dp_14">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:minHeight="@dimen/dp_145"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/dp_20">
+
+
+            <TextView
+                android:id="@+id/dialog_notice_title"
+                android:layout_width="@dimen/dp_176"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/dp_28"
+                android:gravity="center"
+                android:minHeight="@dimen/dp_40"
+                android:text="删除后将不可恢复\n
+确认将此视频从本机删除？"
+                android:textColor="@color/gray_333333" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_30"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="41" />
+
+                <TextView
+                    android:id="@+id/dialog_notice_cancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp_29"
+                    android:background="@drawable/bg_color_f5_line_d5"
+                    android:gravity="center"
+                    android:minWidth="@dimen/dp_48"
+                    android:paddingStart="@dimen/dp_14"
+                    android:paddingEnd="@dimen/dp_14"
+                    android:text="取消"
+                    android:textColor="@color/gray_999999"
+                    android:textSize="@dimen/sp_13" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="48" />
+
+                <TextView
+                    android:id="@+id/dialog_notice_submit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp_29"
+                    android:background="@drawable/bg_color_black_d5"
+                    android:gravity="center"
+                    android:minWidth="@dimen/dp_48"
+                    android:paddingStart="@dimen/dp_14"
+                    android:paddingEnd="@dimen/dp_14"
+                    android:text="删除"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_13" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="48" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <View
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

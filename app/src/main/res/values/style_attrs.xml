@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="drawableWidth_left" format="dimension" />
+    <attr name="drawableHeight_left" format="dimension" />
+    <attr name="drawableWidth_top" format="dimension" />
+    <attr name="drawableHeight_top" format="dimension" />
+    <attr name="drawableWidth_right" format="dimension" />
+    <attr name="drawableHeight_right" format="dimension" />
+    <attr name="drawableWidth_bottom" format="dimension" />
+    <attr name="drawableHeight_bottom" format="dimension" />
+    <declare-styleable name="RadioImgBtn">
+        <attr name="drawableWidth_left" />
+        <attr name="drawableHeight_left" />
+        <attr name="drawableWidth_top" />
+        <attr name="drawableHeight_top" />
+        <attr name="drawableWidth_right" />
+        <attr name="drawableHeight_right" />
+        <attr name="drawableWidth_bottom" />
+        <attr name="drawableHeight_bottom" />
+    </declare-styleable>
+</resources>

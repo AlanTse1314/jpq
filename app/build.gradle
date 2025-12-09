@@ -1,0 +1,99 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.conbaob.cardrecord'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.conbaob.cardrecord"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    signingConfigs {
+        realse {
+            storeFile file('E:\\cardrecord\\cardrec.jks')
+            storePassword '123456'
+            keyPassword '123456'
+            keyAlias 'cc'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.realse
+        }
+        debug {
+            signingConfig signingConfigs.realse
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    androidResources {
+        noCompress 'pt'
+    }
+
+}
+
+dependencies {
+
+    implementation libs.appcompat
+    implementation libs.material
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+    implementation 'com.github.bumptech.glide:glide:4.11.0'
+
+    // To use Standard variant:
+    implementation 'cz.adaptech.tesseract4android:tesseract4android:4.9.0'
+    //gson
+    implementation 'com.google.code.gson:gson:2.8.6'
+
+    //添加lombok依赖
+    annotationProcessor libs.lombok
+    compileOnly libs.lombok
+
+    implementation 'org.pytorch:pytorch_android:1.12.2'
+    implementation 'org.pytorch:pytorch_android_torchvision:1.12.2'
+
+    implementation("org.tensorflow:tensorflow-lite:2.14.0")
+    implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
+
+    // 添加依赖
+//    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.17.0'
+    implementation "io.github.cymchad:BaseRecyclerViewAdapterHelper4:4.1.4"
+
+
+    //retrofit2
+    implementation 'com.squareup.retrofit2:retrofit:2.6.2'
+    implementation 'com.squareup.retrofit2:converter-gson:2.6.2'
+    implementation 'com.squareup.retrofit2:adapter-rxjava2:2.6.2'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.2.2'
+    //gson
+    implementation 'com.google.code.gson:gson:2.8.6'
+    //rxjava
+    implementation 'io.reactivex.rxjava2:rxandroid:2.1.1'
+    implementation 'io.reactivex.rxjava2:rxjava:2.2.10'
+    implementation 'com.jakewharton.rxbinding3:rxbinding:3.0.0'
+
+
+    api 'com.tencent.mm.opensdk:wechat-sdk-android:+'
+    api 'com.alipay.sdk:alipaysdk-android:+@aar'
+
+    implementation 'com.github.dhaval2404:imagepicker:2.1'
+
+    implementation 'com.aliyun.dpa:oss-android-sdk:+'
+    implementation libs.firebase.crashlytics.buildtools
+    // 如果使用最新版本
+     implementation 'com.microsoft.onnxruntime:onnxruntime-android:latest.release'
+}

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/text_login_tlile_t"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/dp_10"
+        android:paddingEnd="@dimen/dp_10"
+        android:text="关闭"
+        android:textColor="@color/gray_333333"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintBottom_toBottomOf="@+id/text_login_tlile"
+        app:layout_constraintStart_toEndOf="@+id/text_login_tlile"
+        app:layout_constraintTop_toTopOf="@+id/text_login_tlile" />
+
+    <ImageView
+        android:id="@+id/text_login_tlile"
+        android:layout_width="@dimen/dp_8"
+        android:layout_height="@dimen/dp_14"
+        android:layout_marginStart="@dimen/dp_14"
+        android:layout_marginTop="@dimen/dp_43"
+        android:src="@mipmap/ic_back_arr"
+        android:textAlignment="textStart"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:layout_width="@dimen/dp_96"
+        android:layout_height="@dimen/dp_96"
+        android:layout_marginTop="@dimen/dp_144"
+        android:src="@mipmap/ic_launcher_round"
+        android:textAlignment="textStart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/logo_text"
+        android:layout_width="@dimen/dp_182"
+        android:layout_height="@dimen/dp_29"
+        android:layout_marginTop="@dimen/dp_269"
+        android:src="@mipmap/login_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+         />
+
+
+    <TextView
+        android:id="@+id/btn_to_phone_login"
+        style="@style/main_btn"
+        android:layout_marginBottom="@dimen/dp_200"
+        android:text="手机号登录"
+
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+
+    <TextView
+        android:id="@+id/btn_wechat_login"
+        style="@style/main_btn"
+        android:layout_marginBottom="@dimen/dp_137"
+        android:text="微信登录"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_48"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <CheckBox
+            android:id="@+id/agreement_check"
+            android:layout_width="@dimen/dp_14"
+            android:layout_height="@dimen/dp_14"
+            android:layout_gravity="center_vertical"
+            android:layout_marginRight="@dimen/dp_6"
+            android:background="@drawable/selector_radio_btn"
+            android:button="@null" />
+
+        <TextView
+            android:id="@+id/text_login_agreement"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:text="我已阅读并同意《用户协议》和《隐私政策》"
+            android:textColor="@color/gray_999999"
+            android:textSize="@dimen/sp_14"
+
+            />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

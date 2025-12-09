@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center|top"
+    android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="@dimen/dp_331"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_14"
+        app:cardCornerRadius="@dimen/dp_5">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/dp_14">
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="left|top"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="添加游戏名称"
+                    android:textColor="#ff000000"
+                    android:textSize="@dimen/sp_14" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_38"
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/main_name_edit"
+                        android:layout_width="@dimen/dp_302"
+                        android:layout_height="@dimen/dp_38"
+                        android:background="@drawable/bg_color_f5_line_d5"
+                        android:gravity="center|left"
+                        android:hint="请输入游戏名称"
+                        android:paddingStart="@dimen/dp_10"
+                        android:paddingEnd="@dimen/dp_10"
+                        android:textSize="@dimen/sp_14"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/main_name_edit_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <View
+                            android:layout_width="@dimen/dp_38"
+                            android:layout_height="@dimen/dp_38"
+                            android:background="@mipmap/ic_main_add" />
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/main_name_rec"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="@dimen/dp_14" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_14"
+                    android:text="选择玩法"
+                    android:textColor="#ff000000"
+                    android:textSize="@dimen/sp_14" />
+
+
+                <RadioGroup
+                    android:id="@+id/main_rg_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_38"
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/main_rg_1_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/dp_14"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="斗地主"
+                        android:textColor="@color/selector_radio_text" />
+
+                    <RadioButton
+                        android:id="@+id/main_rg_1_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="跑得快"
+                        android:textColor="@color/selector_radio_text" />
+
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_14"
+                    android:text="选择玩法"
+                    android:textColor="#ff000000"
+                    android:textSize="@dimen/sp_14" />
+
+                <RadioGroup
+                    android:id="@+id/main_rg_2"
+                    android:layout_width="@dimen/dp_178"
+                    android:layout_height="@dimen/dp_38"
+
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/main_rg_2_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/dp_14"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="默认玩法"
+                        android:textColor="@color/selector_radio_text" />
+
+                    <RadioButton
+                        android:id="@+id/main_rg_2_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="癞子玩法"
+                        android:textColor="@color/selector_radio_text" />
+
+                </RadioGroup>
+
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_2"
+                    android:layout_marginTop="@dimen/dp_14"
+                    android:background="@drawable/deliver_line_stock" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_14"
+                    android:text="人数设置"
+                    android:textColor="#ff000000"
+                    android:textSize="@dimen/sp_14" />
+
+                <RadioGroup
+                    android:id="@+id/main_rg_3"
+                    android:layout_width="@dimen/dp_178"
+                    android:layout_height="@dimen/dp_38"
+
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/main_rg_3_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/dp_14"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="2人"
+                        android:textColor="@color/selector_radio_text" />
+
+                    <RadioButton
+                        android:id="@+id/main_rg_3_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/dp_14"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="3人"
+                        android:textColor="@color/selector_radio_text" />
+
+                    <RadioButton
+                        android:id="@+id/main_rg_3_3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="4人"
+                        android:textColor="@color/selector_radio_text" />
+
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_14"
+                    android:text="牌副数"
+                    android:textColor="#ff000000"
+                    android:textSize="@dimen/sp_14" />
+
+                <RadioGroup
+                    android:id="@+id/main_rg_4"
+                    android:layout_width="@dimen/dp_178"
+                    android:layout_height="@dimen/dp_38"
+
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/main_rg_4_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/dp_14"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="1副"
+                        android:textColor="@color/selector_radio_text" />
+
+                    <RadioButton
+                        android:id="@+id/main_rg_4_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/dp_14"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="2副"
+                        android:textColor="@color/selector_radio_text" />
+
+                    <RadioButton
+                        android:id="@+id/main_rg_4_3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/ra_btn_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:text="3副"
+                        android:textColor="@color/selector_radio_text" />
+
+                </RadioGroup>
+            </LinearLayout>
+
+            <View
+                android:layout_width="@dimen/dp_76"
+                android:layout_height="@dimen/dp_133"
+                android:layout_gravity="bottom|end"
+                android:background="@mipmap/bg_main" />
+
+        </FrameLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+    <LinearLayout
+        android:id="@+id/test_2"
+        android:layout_width="@dimen/dp_302"
+        android:layout_height="@dimen/dp_48"
+        android:layout_marginTop="@dimen/dp_56"
+        android:layout_marginBottom="@dimen/dp_115"
+        android:background="@drawable/main_btn_bg"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/submitBtn_img"
+            android:layout_width="@dimen/dp_19"
+            android:layout_height="@dimen/dp_19"
+            android:background="@mipmap/ic_play" />
+
+        <TextView
+            android:id="@+id/submitBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_5"
+            android:text="开始记牌"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/sp_15" />
+    </LinearLayout>
+</LinearLayout>

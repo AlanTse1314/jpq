@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page_1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center|top"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="@dimen/dp_331"
+        android:layout_height="@dimen/dp_72"
+        android:layout_marginTop="@dimen/dp_14"
+        android:background="@mipmap/ic_q_header" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/main_question_rec"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="@dimen/dp_20"
+        android:paddingTop="@dimen/dp_14" />
+</LinearLayout>
